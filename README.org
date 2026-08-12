@@ -7,3 +7,4 @@ An experimental minimal chat written in Common Lisp
 | commit  | 0835fe9                                       |
 | systems | lisp-chat                                     |
 |---------+-----------------------------------------------|
+ 
