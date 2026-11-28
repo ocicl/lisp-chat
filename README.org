@@ -4,7 +4,7 @@ An experimental minimal chat written in Common Lisp
 
 |---------+-----------------------------------------------|
 | source  | git:https://github.com/ryukinix/lisp-chat.git |
-| commit  | 60e9063                                       |
+| commit  | e03b5b5                                       |
 | systems | lisp-chat                                     |
 |---------+-----------------------------------------------|
  
